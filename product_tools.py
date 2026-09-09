@@ -1,3 +1,5 @@
+# Product lookup tool for Sales Triage Agent
+
 import csv
 
 def check_product(product_name):
