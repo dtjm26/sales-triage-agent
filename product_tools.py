@@ -15,7 +15,10 @@ def check_product(product_name):
                     "stock": int(row["Stock"])
                 }
 
-            return none 
+            return {
+                "found": False, 
+                "message": "Product not found"
+            } 
 
 product = check_product("Product A")
 
